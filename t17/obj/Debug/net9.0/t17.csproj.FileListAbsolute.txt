@@ -1,0 +1,14 @@
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.AssemblyInfoInputs.cache
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.AssemblyInfo.cs
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.csproj.CoreCompileInputs.cache
+C:\Users\Webskill\Desktop\c#555555555\t17\bin\Debug\net9.0\t17.exe
+C:\Users\Webskill\Desktop\c#555555555\t17\bin\Debug\net9.0\t17.deps.json
+C:\Users\Webskill\Desktop\c#555555555\t17\bin\Debug\net9.0\t17.runtimeconfig.json
+C:\Users\Webskill\Desktop\c#555555555\t17\bin\Debug\net9.0\t17.dll
+C:\Users\Webskill\Desktop\c#555555555\t17\bin\Debug\net9.0\t17.pdb
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.dll
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\refint\t17.dll
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.pdb
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\t17.genruntimeconfig.cache
+C:\Users\Webskill\Desktop\c#555555555\t17\obj\Debug\net9.0\ref\t17.dll
