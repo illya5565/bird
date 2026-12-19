@@ -70,6 +70,7 @@ public class ConsolePainter
         int totalBlocksWidth = width + 2;
 
         Console.ForegroundColor = BorderColor;
+        LastColorId = 255;
 
         if (TrySetCursorSafe(0, 0))
         {
@@ -104,6 +105,8 @@ private void DrawByteMatrixToConsoleCore(byte[,] matrix, int startX, int startY)
 {
     int height = matrix.GetLength(0);
     int width = matrix.GetLength(1);
+
+    LastColorId = 255;
 
     for (int y = 0; y < height; y++)
     {

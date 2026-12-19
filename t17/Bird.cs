@@ -1,33 +1,50 @@
-
-public class Bird : GamePlayer
+public class Bird : GameObject
 {
-    public int FallInterval { get; set; } = 5;
+    public int Width { get; set; } = 1;
+    public int Height { get; set; } = 1;
+    public byte DrawValue { get; set; } = 2;
 
-    public Bird() : base()
+    public int FallInterval { get; set; } = 2;
+
+    private int _tickCounter;
+    private int _fallCount;
+
+    public Bird(int x, int y, byte drawValue = 2)
     {
+        X = x;
+        Y = y;
+        DrawValue = drawValue;
     }
 
-    public Bird(int x, int y) : base(x, y)
+    public void Jump(int presses = 1)
     {
-    }
+        // якшо за один тік нажати декілька разів пробел то буде вищий стрибок
+        int step = Math.Clamp(presses, 1, 3);
+        Y = Math.Max(0, Y - step);
+        //
 
-    public override void Control(UserInputManager userInputManager, GameBoard gameBoard)
+        _fallCount = 0;
+        _tickCounter = 0;
+    }
+    // код який рахує тіки і відповідає за наростання падіння
+    public void OneTick(GameBoard board)
     {
-        if (Console.KeyAvailable && Console.ReadKey(intercept: true).Key == ConsoleKey.Spacebar)
+        _tickCounter++;
+        if (_tickCounter < FallInterval)
         {
-            if (Y > 0)
-            {
-                Y--;
-            }
+            return;
+        }
+
+        _tickCounter = 0;
+
+        int fallStep = 1 + (_fallCount / 2);
+        Y += fallStep;
+        _fallCount++;
+
+        if (Y > board.Height - Height)
+        {
+            Y = board.Height - Height;
         }
     }
-
-    public void OneTick(GameBoard gameBoard)
-    {
-        base.OneTick();
-        if (TickCounter % FallInterval == 0 && Y + 1 < gameBoard.Height - 1)
-        {
-            Y++;
-        }
-    }
+    //
 }
